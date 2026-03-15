@@ -42,4 +42,4 @@ class Menu:
         text_rect=text_surf.get_rect(center=text_center_pos)
         self.window.blit(source=text_surf, dest=text_rect)  # Draw text in the monitor.
 
-
+# test para commit
